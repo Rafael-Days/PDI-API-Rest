@@ -10,3 +10,11 @@ Ordem das etapas do projeto:
 - Documentação com swagger/openAPI
 - Verificar paginação
 - CASO SOBRE TEMPO: Autorização do usuario para fazer requisições
+
+Domain: entity, enums
+Repository
+Service
+Controller
+dto
+mapper
+exception
