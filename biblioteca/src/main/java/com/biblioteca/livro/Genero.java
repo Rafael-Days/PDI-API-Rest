@@ -1,10 +1,10 @@
 package com.biblioteca.livro;
 
-public enum GeneroLiterario {
+public enum Genero {
 
     ROMANCE,
     FANTASIA,
-    FICÇÃO, //VERIFICAR DE COLOCAR FICÇÃO CIENTÍFICA, COMO FUNCIONA O ESPAÇO EM BRANCO
+    FICÇÃO,
     SUSPENCE,
     TERROR,
     MISTÉRIO,

@@ -1,9 +1,9 @@
 package com.biblioteca.autor;
 
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 
 public record AutorResponse(
         String nome,
-        GeneroLiterario principalGenero
+        Genero principalGenero
 ) {
 }

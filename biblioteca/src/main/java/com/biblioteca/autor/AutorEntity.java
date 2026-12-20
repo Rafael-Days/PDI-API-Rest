@@ -1,6 +1,6 @@
 package com.biblioteca.autor;
 
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -23,5 +23,5 @@ public class AutorEntity {
 
     @Enumerated(EnumType.STRING)
     @Column(name = "genero")
-    private GeneroLiterario principalGenero;
+    private Genero principalGenero;
 }

@@ -1,0 +1,13 @@
+# Arquivos compilados Java
+*.class
+
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.xml
+
+# Logs
+*.log

@@ -1,10 +1,10 @@
 package com.biblioteca.cliente;
 
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 
 public record ClienteResponse(
         String nome,
-        GeneroLiterario generoFavorito,
+        Genero generoFavorito,
         Boolean temEmprestimo
 ) {
 }

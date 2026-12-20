@@ -1,13 +1,12 @@
 package com.biblioteca.livro.dto;
 
-import com.biblioteca.autor.AutorResponse;
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 
 public record LivroRequest(
         Long id,
-        String nomeLivro,
-        AutorResponse autor,
-        GeneroLiterario genero,
+        String titulo,
+        Long autorId,
+        Genero genero,
         Integer qtdDisponivel
 ) {
 }

@@ -1,12 +1,12 @@
 package com.biblioteca.livro.dto;
 
 import com.biblioteca.autor.AutorResponse;
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 
 public record LivroResponse(
-        String nomeLivro,
+        String titulo,
         AutorResponse autor,
-        GeneroLiterario genero,
+        Genero genero,
         Integer qtdDisponivel
 ) {
 }

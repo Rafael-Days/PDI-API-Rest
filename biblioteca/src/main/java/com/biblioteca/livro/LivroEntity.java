@@ -13,14 +13,13 @@ import lombok.Setter;
 @Getter
 @AllArgsConstructor
 @NoArgsConstructor
-
 public class LivroEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String nomeLivro;
+    private String titulo;
 
     @ManyToOne
     @JoinColumn(name = "autor_entidade_id")
@@ -29,7 +28,7 @@ public class LivroEntity {
     private String editora;
 
     @Enumerated(EnumType.STRING)
-    private GeneroLiterario generoLiterario;
+    private Genero genero;
 
     private Integer qtdDisponivel;
 

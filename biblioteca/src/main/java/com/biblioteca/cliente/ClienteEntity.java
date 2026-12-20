@@ -1,6 +1,6 @@
 package com.biblioteca.cliente;
 
-import com.biblioteca.livro.GeneroLiterario;
+import com.biblioteca.livro.Genero;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -21,7 +21,7 @@ public class ClienteEntity {
     private String nome;
 
     @Enumerated(EnumType.STRING)
-    private GeneroLiterario generoFavorito;
+    private Genero generoFavorito;
 
     private Boolean temEmprestimo = false; //Todo: se tiver emprestimo, aparecer data de quando tem que devolver
 
