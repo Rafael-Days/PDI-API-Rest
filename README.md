@@ -11,10 +11,19 @@ Ordem das etapas do projeto:
 - Verificar paginação
 - CASO SOBRE TEMPO: Autorização do usuario para fazer requisições
 
-Domain: entity, enums
-Repository
-Service
-Controller
-dto
-mapper
-exception
+Requests:
+
+Livro:
+{
+    "titulo": "Almas Mortas",
+    "autorId": 3,
+    "genero": "ROMANCE",
+    "qtdDisponivel": 10
+}
+
+Cliente:
+{
+    "nome": "Nikola",
+    "principalGenero": "ROMANCE",
+    "temEmprestimo": false
+}
