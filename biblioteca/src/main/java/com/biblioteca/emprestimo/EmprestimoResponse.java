@@ -1,6 +1,6 @@
 package com.biblioteca.emprestimo;
 
-import com.biblioteca.cliente.ClienteResponse;
+import com.biblioteca.cliente.dto.ClienteResponse;
 import com.biblioteca.livro.dto.LivroResponse;
 
 import java.time.LocalDateTime;

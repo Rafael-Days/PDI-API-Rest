@@ -1,4 +1,4 @@
-package com.biblioteca.cliente;
+package com.biblioteca.cliente.dto;
 
 import com.biblioteca.livro.Genero;
 

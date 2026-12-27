@@ -1,6 +1,6 @@
 package com.biblioteca.livro.dto;
 
-import com.biblioteca.autor.AutorResponse;
+import com.biblioteca.autor.dto.AutorResponse;
 import com.biblioteca.livro.Genero;
 
 public record LivroResponse(

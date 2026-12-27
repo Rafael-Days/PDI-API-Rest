@@ -1,4 +1,4 @@
-package com.biblioteca.autor;
+package com.biblioteca.autor.dto;
 
 import com.biblioteca.livro.Genero;
 

@@ -34,14 +34,11 @@ public class LivroService {
     }
 
     public LivroResponse cadastrar(LivroRequest request) {
-
         LivroEntity livro = mapper.toEntity(request);
-
         AutorEntity autor = autorRepository.findById(request.autorId())
                 .orElseThrow(() -> new AutorNotFoundException(request.autorId()));
 
         livro.setAutor(autor);
-
         LivroEntity salvo = repository.save(livro);
 
         return mapper.toResponse(salvo);
@@ -52,7 +49,6 @@ public class LivroService {
                 .orElseThrow(() -> new LivroNotFoundException(id));
 
         livro.setQtdDisponivel(qtdDisponivel);
-
         LivroEntity atualizado = repository.save(livro);
 
         return mapper.toResponse(atualizado);

@@ -3,7 +3,6 @@ package com.biblioteca.livro;
 import com.biblioteca.livro.dto.LivroRequest;
 import com.biblioteca.livro.dto.LivroResponse;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -27,10 +26,8 @@ public class LivroController {
     }
 
     @PostMapping("/cadastrar")
-    public ResponseEntity<LivroResponse> postBook(
-            @RequestBody LivroRequest request) {
-        return ResponseEntity.status(HttpStatus.CREATED)
-                .body(service.cadastrar(request));
+    public ResponseEntity<LivroResponse> postBook(@RequestBody LivroRequest request) {
+        return ResponseEntity.ok(service.cadastrar(request));
     }
     //refatorar nome do patch
     @PatchMapping("/atualizar/{id}")
